@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacte | Cartutx, videojocs retro a Tarragona</title>
+  <meta name="description" content="Contacta amb Cartutx per demanar pressupost de reparació, reservar un taller o vendre la teva col·lecció. Botiga al centre de Tarragona.">
+  <meta name="author" content="Pau Rodríguez">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://paro052.github.io/Projecte-Web---Cartutx/contacte.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contacte | Cartutx">
+  <meta property="og:description" content="Demana pressupost o reserva un taller a la botiga de videojocs retro de Tarragona.">
+  <meta property="og:image" content="https://paro052.github.io/Projecte-Web---Cartutx/img/cartutx-og.jpg">
+  <meta property="og:url" content="https://paro052.github.io/Projecte-Web---Cartutx/contacte.html">
+  <meta property="og:locale" content="ca_ES">
+
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="saltar" href="#contingut">Salta al contingut principal</a>
+
+  <header class="capcalera">
+    <a class="logo" href="index.html">
+      <img src="img/cartutx.svg" alt="" width="32" height="30">
+      Cartutx
+    </a>
+    <nav aria-label="Menú principal">
+      <ul class="menu">
+        <li><a href="index.html">Inici</a></li>
+        <li><a href="serveis.html">Serveis i productes</a></li>
+        <li><a href="nosaltres.html">Sobre nosaltres</a></li>
+        <li><a href="contacte.html" class="actiu">Contacte</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contingut">
+
+    <header class="cap-pagina">
+      <h1>Contacte</h1>
+      <p class="destacat">Demana un pressupost, reserva un taller o pregunta'ns el que vulguis. Et respondrem en menys de 24 hores.</p>
+    </header>
+
+    <section>
+      <h2>Envia'ns un missatge</h2>
+      <p>Els camps marcats amb <abbr title="obligatori">*</abbr> són obligatoris.</p>
+
+      <form class="formulari" action="gracies.html" method="get" name="contacte">
+
+        <fieldset>
+          <legend>Les teves dades</legend>
+          <p>
+            <label for="nom">Nom i cognoms <abbr title="obligatori">*</abbr></label>
+            <input type="text" id="nom" name="nom" required autocomplete="name" maxlength="80">
+          </p>
+          <p>
+            <label for="correu">Correu electrònic <abbr title="obligatori">*</abbr></label>
+            <input type="email" id="correu" name="correu" required autocomplete="email" placeholder="nom@exemple.cat">
+          </p>
+          <p>
+            <label for="telefon">Telèfon (opcional)</label>
+            <input type="tel" id="telefon" name="telefon" autocomplete="tel" pattern="[0-9]{9}" title="9 xifres, sense espais">
+            <small>9 xifres, sense espais. Exemple: 612345678</small>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>La teva consulta</legend>
+          <p>
+            <label for="motiu">Motiu <abbr title="obligatori">*</abbr></label>
+            <select id="motiu" name="motiu" required>
+              <option value="">Tria una opció</option>
+              <option value="reparacio">Pressupost de reparació</option>
+              <option value="compra">Comprar un producte</option>
+              <option value="venda">Vendre la meva col·lecció</option>
+              <option value="taller">Reservar un taller</option>
+              <option value="altres">Altres</option>
+            </select>
+          </p>
+          <p>
+            <label for="consola">Consola o joc (si n'hi ha)</label>
+            <input type="text" id="consola" name="consola">
+          </p>
+          <p>
+            <label for="data">Data preferida per venir a la botiga</label>
+            <input type="date" id="data" name="data" min="2026-12-01">
+          </p>
+          <p>
+            <label for="missatge">Missatge <abbr title="obligatori">*</abbr></label>
+            <textarea id="missatge" name="missatge" rows="6" required minlength="10" maxlength="1000"></textarea>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Com prefereixes que et contactem?</legend>
+          <p class="opcions">
+            <input type="radio" id="via-correu" name="via" value="correu" checked>
+            <label for="via-correu">Per correu electrònic</label>
+            <input type="radio" id="via-telefon" name="via" value="telefon">
+            <label for="via-telefon">Per telèfon</label>
+          </p>
+        </fieldset>
+
+        <section class="info-rgpd">
+          <h3>Informació bàsica sobre protecció de dades</h3>
+          <dl>
+            <dt>Responsable</dt>
+            <dd>Cartutx (Carrer de la Unió, 12, 43001 Tarragona).</dd>
+            <dt>Finalitat</dt>
+            <dd>Respondre la teva consulta i, si ho acceptes, enviar-te el butlletí.</dd>
+            <dt>Legitimació</dt>
+            <dd>El teu consentiment.</dd>
+            <dt>Drets</dt>
+            <dd>Accés, rectificació, supressió i altres, com s'explica a la <a href="privadesa.html">política de privadesa</a>.</dd>
+          </dl>
+        </section>
+
+        <p class="casella">
+          <input type="checkbox" id="privadesa" name="privadesa" value="acceptada" required>
+          <label for="privadesa">He llegit i accepto la <a href="privadesa.html">política de privadesa</a> <abbr title="obligatori">*</abbr></label>
+        </p>
+        <p class="casella">
+          <input type="checkbox" id="butlleti" name="butlleti" value="si">
+          <label for="butlleti">Vull rebre el butlletí mensual amb novetats i tallers (opcional)</label>
+        </p>
+
+        <p>
+          <button type="submit">Envia el missatge</button>
+          <button type="reset" class="boto-secundari">Esborra</button>
+        </p>
+      </form>
+    </section>
+
+    <section>
+      <h2>On som</h2>
+      <address>
+        Cartutx<br>
+        Carrer de la Unió, 12<br>
+        43001 Tarragona<br>
+        Telèfon: <a href="tel:+34977000000">977 000 000</a><br>
+        Correu: <a href="mailto:hola@cartutx.cat">hola@cartutx.cat</a>
+      </address>
+
+      <figure class="taula">
+        <table>
+          <caption>Horari d'obertura</caption>
+          <thead>
+            <tr>
+              <th scope="col">Dia</th>
+              <th scope="col">Matí</th>
+              <th scope="col">Tarda</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Dilluns</th>
+              <td colspan="2">Tancat</td>
+            </tr>
+            <tr>
+              <th scope="row">Dimarts a divendres</th>
+              <td>10:00 - 14:00</td>
+              <td>17:00 - 20:00</td>
+            </tr>
+            <tr>
+              <th scope="row">Dissabte</th>
+              <td>10:00 - 14:00</td>
+              <td>Tancat</td>
+            </tr>
+            <tr>
+              <th scope="row">Diumenge</th>
+              <td colspan="2">Tancat</td>
+            </tr>
+          </tbody>
+        </table>
+      </figure>
+
+      <p><a href="https://www.openstreetmap.org/?mlat=41.1165&amp;mlon=1.2545#map=17/41.1165/1.2545" rel="noopener" target="_blank">Veure la botiga al mapa d'OpenStreetMap</a> (s'obre en una pestanya nova).</p>
+    </section>
+
+  </main>
+
+  <footer class="peu" itemscope itemtype="https://schema.org/Store">
+    <section>
+      <h2 itemprop="name">Cartutx</h2>
+      <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+        <data itemprop="streetAddress" value="Carrer de la Unió, 12">Carrer de la Unió, 12</data><br>
+        <data itemprop="postalCode" value="43001">43001</data>
+        <data itemprop="addressLocality" value="Tarragona">Tarragona</data>
+      </address>
+      <p>
+        Telèfon: <a href="tel:+34977000000" itemprop="telephone">977 000 000</a><br>
+        Correu: <a href="mailto:hola@cartutx.cat" itemprop="email">hola@cartutx.cat</a>
+      </p>
+      <p>Horari: <data itemprop="openingHours" value="Tu-Sa 10:00-14:00">dimarts a dissabte, de 10 a 14 h</data> i <data itemprop="openingHours" value="Tu-Fr 17:00-20:00">dimarts a divendres, de 17 a 20 h</data></p>
+    </section>
+    <nav>
+      <h2>Enllaços d'interès</h2>
+      <ul>
+        <li><a href="privadesa.html">Política de privadesa</a></li>
+        <li><a href="privadesa.html#galetes">Política de galetes</a></li>
+        <li><a href="contacte.html">Contacte</a></li>
+        <li><a href="https://www.instagram.com/" rel="noopener" target="_blank">Instagram (s'obre en una pestanya nova)</a></li>
+      </ul>
+    </nav>
+    <p class="legal"><small>&copy; 2026 Cartutx. Projecte acadèmic de Pau Rodríguez (empresa fictícia).</small></p>
+  </footer>
+
+</body>
+</html>

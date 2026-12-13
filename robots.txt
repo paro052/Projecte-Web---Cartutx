@@ -1,0 +1,6 @@
+# Permet a tots els cercadors rastrejar el web
+User-agent: *
+Allow: /
+Disallow: /gracies.html
+
+Sitemap: https://paro052.github.io/Projecte-Web---Cartutx/sitemap.xml
